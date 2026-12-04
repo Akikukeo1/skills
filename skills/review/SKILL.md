@@ -31,6 +31,10 @@ Inspect repository instructions and the relevant Git diff.
 Read surrounding code as necessary, but do not silently broaden
 the scope of reportable findings.
 
+All selected Skills and delegated subagents must use
+the review scope resolved by this Skill.
+Do not independently redefine or broaden that scope.
+
 ## Review methodology
 
 Use the following Skills when available and appropriate:
@@ -52,6 +56,9 @@ Independently verify their findings before including them
 in the final report.
 
 ## Investigation
+
+Inspect source files, callers, and tests against the
+resolved review snapshot, not an unrelated working tree state.
 
 Inspect relevant callers, dependencies, guards, tests,
 repository instructions, and nearby conventions.
@@ -122,6 +129,10 @@ NIT categories must be one of:
 
 Assign priority according to actual impact and triggering conditions,
 not merely the type of defect.
+
+Retain evidence-backed convention mismatches even when
+they have no demonstrated behavioral impact.
+Classify them as NITs when they are nonblocking.
 
 ## Workspace constraints
 
